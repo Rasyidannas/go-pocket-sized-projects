@@ -4,7 +4,7 @@ import (
 	"golang.org/x/sync/errgroup"
 )
 
-func main() {
+func cookMain() {
 	var g errgroup.Group
 	g.SetLimit(2)
 
